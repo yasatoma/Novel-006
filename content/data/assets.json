@@ -47,12 +47,12 @@
   "characters": {
     "CH_000": {
       "name": "直人",
-      "color": "#4F7FCB",
+      "color": "#80B7FF",
       "expressions": {}
     },
     "CH_001": {
       "name": "綾乃",
-      "color": "#C85A6A",
+      "color": "#FF8898",
       "expressions": {
         "基本": "CH_001_基本.webp",
         "微笑み": "CH_001_微笑み.webp",
@@ -65,7 +65,7 @@
     },
     "CH_002": {
       "name": "大庭",
-      "color": "#4F7FCB",
+      "color": "#B5C5D9",
       "expressions": {
         "基本": "CH_002_基本.webp",
         "不安": "CH_002_不安.webp",
@@ -74,7 +74,7 @@
     },
     "CH_003": {
       "name": "黒川",
-      "color": "#4F7FCB",
+      "color": "#65D9E9",
       "expressions": {
         "基本": "CH_003_基本.webp",
         "真剣": "CH_003_真剣.webp"
@@ -82,7 +82,7 @@
     },
     "CH_004": {
       "name": "久我",
-      "color": "#4F7FCB",
+      "color": "#A6A0FF",
       "expressions": {
         "基本": "CH_004_基本.webp",
         "不機嫌": "CH_004_不機嫌.webp"
@@ -90,7 +90,7 @@
     },
     "CH_005": {
       "name": "桐生",
-      "color": "#C85A6A",
+      "color": "#EBA2CE",
       "expressions": {
         "基本": "CH_005_基本.webp",
         "真剣": "CH_005_真剣.webp",
@@ -99,7 +99,7 @@
     },
     "CH_006": {
       "name": "村瀬",
-      "color": "#4F7FCB",
+      "color": "#91CFBA",
       "expressions": {
         "基本": "CH_006_基本.webp",
         "厳しい": "CH_006_厳しい.webp"
@@ -107,7 +107,7 @@
     },
     "CH_007": {
       "name": "すず",
-      "color": "#C85A6A",
+      "color": "#FFD0BB",
       "expressions": {
         "基本": "CH_007_基本.webp",
         "不安": "CH_007_不安.webp",
